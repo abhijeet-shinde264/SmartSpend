@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/previews/smartspend-banner.png" alt="SmartSpend — Track spending. Plan ahead." width="100%">
+  <img src="smartspend-banner.png" alt="SmartSpend — Track spending. Plan ahead." width="100%">
 </p>
 
 # SmartSpend
@@ -29,25 +29,25 @@ These illustrated previews use fictional amounts. Device screenshots can replace
 
 Monthly balance, income, expenses and budget progress.
 
-<img src="docs/previews/home-preview.png" alt="SmartSpend Home sample image" width="340">
+<img src="HomePage_1.png" alt="SmartSpend Home sample image" width="340"> <img src="HomePage_2.png" alt="SmartSpend Home sample image" width="340">
 
 ### Activity
 
 Transaction history, search and filters.
 
-<img src="docs/previews/activity-preview.png" alt="SmartSpend Activity sample image" width="340">
+<img src="Activity.png" alt="SmartSpend Activity sample image" width="340">
 
 ### Insights
 
 Spending trends and category breakdowns.
 
-<img src="docs/previews/insights-preview.png" alt="SmartSpend Insights sample image" width="340">
+<img src="Insights_1.png" alt="SmartSpend Insights sample image" width="340">  <img src="Insights_2.png" alt="SmartSpend Insights sample image" width="340">
 
 ### Plan
 
 Budgets, savings goals, installments and preferences.
 
-<img src="docs/previews/plan-preview.png" alt="SmartSpend Plan sample image" width="340">
+<img src="Plan_1.png" alt="SmartSpend Plan sample image" width="340"> <img src="Plan_2.png" alt="SmartSpend Plan sample image" width="340"> <img src="Plan_3.png" alt="SmartSpend Plan sample image" width="340"> <img src="Plan_4.png" alt="SmartSpend Plan sample image" width="340">
 
 ## Tech stack
 
